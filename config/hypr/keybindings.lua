@@ -80,9 +80,8 @@ hl.bind("XF86AudioPrev",        hl.dsp.exec_cmd("playerctl previous"),          
 hl.bind("XF86MonBrightnessUp",   hl.dsp.exec_cmd("~/.config/hypr/scripts/Brightness.sh --inc"), { locked = true, repeating = true })
 hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("~/.config/hypr/scripts/Brightness.sh --dec"), { locked = true, repeating = true })
 
--- Switch keyboard layout (to get the name use "hyprctl devices")
--- hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("/usr/local/bin/switch_kbd_layout.sh royuan-gaming-keyboard"))
-hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("/usr/local/bin/switch_kbd_layout.sh sofle-eyelash-sofle-keyboard"))
+-- Switch keyboard layout (applies to every connected keyboard)
+hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("~/.config/hypr/scripts/SwitchKeyboardLayout.sh"))
 
 -- Screenshot
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("/usr/local/bin/take_sc.sh ~/Pictures/Screenshots/$(date +%Y-%m-%d_%H-%m-%s).png"))

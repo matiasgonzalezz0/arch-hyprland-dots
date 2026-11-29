@@ -5,8 +5,6 @@
 -- Autostart necessary processes (like notifications daemons, status bars, etc.)
 -- Or execute your favorite apps at launch like this:
 
-local keyboard = "Sofle"
-
 hl.on("hyprland.start", function()
     -- exec-once = $terminal
     -- exec-once = nm-applet &
@@ -16,7 +14,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("swaync")
     -- Note: originally `exec` (re-runs on reload) — check for a hyprland.reload event if needed
     hl.exec_cmd("awww-daemon")
-    hl.exec_cmd("/usr/local/bin/get_kbd_layout.sh " .. keyboard .. " > ~/.cache/kbd_layout")
+    hl.exec_cmd(os.getenv("HOME") .. "/.config/hypr/scripts/SwitchKeyboardLayout.sh --get > ~/.cache/kbd_layout")
     -- hl.exec_cmd("/usr/local/bin/rclone-onedrive.sh")
 
     -- Note: the XWayland primary output is set dynamically in monitors.lua (apply()).
