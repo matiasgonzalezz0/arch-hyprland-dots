@@ -45,6 +45,11 @@ sudo pacman -S --needed git libnewt sudo diffutils
 
 These are only the scripts' requirements. The programs the configs are for (Hyprland, waybar, rofi, wallust, ...) are installed separately.
 
+Piper voice files live in `~/.local/share/piper/voices/`, not in this repo. `SpeakSelection.sh` and the `SUPER+SHIFT+R` bind expect:
+
+- `~/.local/share/piper/voices/en_US-hfc_female-medium.onnx`
+- `~/.local/share/piper/voices/en_US-hfc_female-medium.onnx.json`
+
 `/usr/local/bin` also contains files that don't belong here (distro-provided ones like the CachyOS `mkinitcpio` wrapper, and private work scripts). Scripts are therefore brought from the machine into `usr_scripts/` **by hand**, only the ones that are mine.
 
 ## Generated files (gitignored)

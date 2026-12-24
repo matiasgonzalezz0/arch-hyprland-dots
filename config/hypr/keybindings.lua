@@ -22,6 +22,12 @@ hl.bind(mainMod .. " + Q",                 hl.dsp.window.close())
 -- hl.bind(mainMod .. " + M",              hl.dsp.exit())
 hl.bind(mainMod .. " + V",                 hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + R",                 hl.dsp.exec_cmd(menu))
+-- Speak the highlighted text with Piper.
+-- Voice files must be stored in ~/.local/share/piper/voices/
+--   en_US-hfc_female-medium.onnx
+--   en_US-hfc_female-medium.onnx.json
+hl.bind(mainMod .. " + SHIFT + R",      hl.dsp.exec_cmd("~/.config/hypr/scripts/SpeakSelection.sh"))
+hl.bind(mainMod .. " + SHIFT + ESCAPE", hl.dsp.exec_cmd("~/.config/hypr/scripts/SpeakSelection.sh --stop"))
 hl.bind(mainMod .. " + P",                 hl.dsp.window.pseudo())        -- dwindle
 hl.bind(mainMod .. " + T",                 hl.dsp.layout("togglesplit"))  -- dwindle
 hl.bind(mainMod .. " + SHIFT + BACKSPACE", hl.dsp.exec_cmd("wlogout"))
